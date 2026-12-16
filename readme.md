@@ -121,6 +121,8 @@ If you find this library useful, consider sponsoring the project to help continu
 
 Developed by [Cristian M. Zangaro](https://github.com/DarkSylver) at [SylSoft](https://github.com/SylSoft-Software-Design).
 
+Work in progress 
+
 ---
 
 # LICENSE
